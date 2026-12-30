@@ -1,0 +1,7 @@
+.venv/
+venv/
+__pycache__/
+.idea/
+ner_output/
+rel_component/training/
+rel_component/training_tiny/

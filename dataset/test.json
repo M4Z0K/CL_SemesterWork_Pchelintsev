@@ -1,0 +1,3862 @@
+[
+  {
+    "id":0,
+    "paragraphs":[
+      {
+        "raw":null,
+        "sentences":[
+          {
+            "tokens":[
+              {
+                "id":0,
+                "orth":"\u041d\u0430\u0441\u043e\u0441",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":1,
+                "orth":"\u043f\u0440\u0435\u0434\u043d\u0430\u0437\u043d\u0430\u0447\u0435\u043d",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":2,
+                "orth":"\u0434\u043b\u044f",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":3,
+                "orth":"\u0442\u0440\u0430\u043d\u0441\u043f\u043e\u0440\u0442\u0438\u0440\u043e\u0432\u0430\u043d\u0438\u044f",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":4,
+                "orth":"\u043c\u0430\u0442\u0435\u0440\u0438\u0430\u043b\u043e\u0432",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":5,
+                "orth":"\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":6,
+                "orth":"\u0438\u0445",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":7,
+                "orth":"\u0441\u043c\u0435\u0441\u0435\u0439",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":8,
+                "orth":"\u0441",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":9,
+                "orth":"\u043a\u043e\u043d\u0441\u0438\u0441\u0442\u0435\u043d\u0446\u0438\u0435\u0439",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":10,
+                "orth":"\u043e\u0442",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":11,
+                "orth":"\u0436\u0438\u0434\u043a\u043e\u0439",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":12,
+                "orth":"\u0441\u0443\u0441\u043f\u0435\u043d\u0437\u0438\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":13,
+                "orth":"\u0434\u043e",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":14,
+                "orth":"\u0432\u044f\u0437\u043a\u043e\u0439",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":15,
+                "orth":"\u043c\u0430\u0441\u0441\u044b",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":16,
+                "orth":",",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":17,
+                "orth":"\u043a\u043e\u0442\u043e\u0440\u0430\u044f",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":18,
+                "orth":"\u0441\u043e\u0434\u0435\u0440\u0436\u0438\u0442",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":19,
+                "orth":"\u0442\u0432\u0435\u0440\u0434\u044b\u0435",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":20,
+                "orth":"\u0447\u0430\u0441\u0442\u0438\u0446\u044b",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":21,
+                "orth":".",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":22,
+                "orth":"\u0414\u0432\u0443\u0445\u0446\u0438\u043b\u0438\u043d\u0434\u0440\u043e\u0432\u044b\u0439",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-SYSTEM"
+              },
+              {
+                "id":23,
+                "orth":"\u043d\u0430\u0441\u043e\u0441",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-SYSTEM"
+              },
+              {
+                "id":24,
+                "orth":"\u0434\u043b\u044f",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-SYSTEM"
+              },
+              {
+                "id":25,
+                "orth":"\u0441\u0443\u0441\u043f\u0435\u043d\u0437\u0438\u0439",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-SYSTEM"
+              },
+              {
+                "id":26,
+                "orth":"\u0441\u043e\u0434\u0435\u0440\u0436\u0438\u0442",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":27,
+                "orth":"\u0437\u0430\u0433\u0440\u0443\u0437\u043e\u0447\u043d\u044b\u0439",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-COMPONENT"
+              },
+              {
+                "id":28,
+                "orth":"\u0431\u0443\u043d\u043a\u0435\u0440",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-COMPONENT"
+              },
+              {
+                "id":29,
+                "orth":"\u0434\u043b\u044f",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":30,
+                "orth":"\u043f\u0440\u0438\u0435\u043c\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-ATTRIBUTE"
+              },
+              {
+                "id":31,
+                "orth":"\u0441\u0443\u0441\u043f\u0435\u043d\u0437\u0438\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-ATTRIBUTE"
+              },
+              {
+                "id":32,
+                "orth":",",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":33,
+                "orth":"\u043c\u0435\u0448\u0430\u043b\u043a\u0443",
+                "space":" ",
+                "tag":"-",
+                "ner":"U-COMPONENT"
+              },
+              {
+                "id":34,
+                "orth":"\u0441",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":35,
+                "orth":"\u0432\u0430\u043b\u043e\u043c",
+                "space":" ",
+                "tag":"-",
+                "ner":"U-COMPONENT"
+              },
+              {
+                "id":36,
+                "orth":"\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":37,
+                "orth":"\u0442\u0440\u0443\u0431\u0447\u0430\u0442\u044b\u043c",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-COMPONENT"
+              },
+              {
+                "id":38,
+                "orth":"\u0437\u043e\u043b\u043e\u0442\u043d\u0438\u043a\u043e\u043c",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-COMPONENT"
+              },
+              {
+                "id":39,
+                "orth":",",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":40,
+                "orth":"\u043a\u043e\u0442\u043e\u0440\u044b\u0439",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":41,
+                "orth":"\u0440\u0430\u0441\u043f\u043e\u043b\u043e\u0436\u0435\u043d",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":42,
+                "orth":"\u0432",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":43,
+                "orth":"\u0437\u0430\u0433\u0440\u0443\u0437\u043e\u0447\u043d\u043e\u043c",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-COMPONENT"
+              },
+              {
+                "id":44,
+                "orth":"\u0431\u0443\u043d\u043a\u0435\u0440\u0435",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-COMPONENT"
+              },
+              {
+                "id":45,
+                "orth":"\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":46,
+                "orth":"\u043f\u0440\u0435\u0434\u043d\u0430\u0437\u043d\u0430\u0447\u0435\u043d",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":47,
+                "orth":"\u0434\u043b\u044f",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":48,
+                "orth":"\u0443\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u0438\u044f",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-ATTRIBUTE"
+              },
+              {
+                "id":49,
+                "orth":"\u0447\u0435\u0440\u0435\u0434\u0443\u044e\u0449\u0438\u043c\u0438\u0441\u044f",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":50,
+                "orth":"\u0446\u0438\u043a\u043b\u0430\u043c\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":51,
+                "orth":"\u0432\u0441\u0430\u0441\u044b\u0432\u0430\u044e\u0449\u0435\u0433\u043e",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":52,
+                "orth":"\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":53,
+                "orth":"\u043d\u0430\u0433\u043d\u0435\u0442\u0430\u0442\u0435\u043b\u044c\u043d\u043e\u0433\u043e",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":54,
+                "orth":"\u0445\u043e\u0434\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":55,
+                "orth":"\u0446\u0438\u043b\u0438\u043d\u0434\u0440\u043e\u0432",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":56,
+                "orth":"\u043f\u043e\u0434\u0430\u0447\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-ATTRIBUTE"
+              },
+              {
+                "id":57,
+                "orth":".",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":58,
+                "orth":"\u0422\u0440\u0443\u0431\u0447\u0430\u0442\u044b\u0439",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-COMPONENT"
+              },
+              {
+                "id":59,
+                "orth":"\u0437\u043e\u043b\u043e\u0442\u043d\u0438\u043a",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-COMPONENT"
+              },
+              {
+                "id":60,
+                "orth":"\u0441\u043e\u0434\u0435\u0440\u0436\u0438\u0442",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":61,
+                "orth":"\u0432\u043f\u0443\u0441\u043a\u043d\u043e\u0435",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-COMPONENT"
+              },
+              {
+                "id":62,
+                "orth":"\u043a\u043e\u043b\u0435\u043d\u043e",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-COMPONENT"
+              },
+              {
+                "id":63,
+                "orth":",",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":64,
+                "orth":"\u0441\u043e\u0432\u0435\u0440\u0448\u0430\u044e\u0449\u0435\u0435",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-ATTRIBUTE"
+              },
+              {
+                "id":65,
+                "orth":"\u043f\u043e\u0432\u043e\u0440\u043e\u0442\u043d\u043e\u0435",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":66,
+                "orth":"\u043a\u0430\u0447\u0430\u043d\u0438\u0435",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":67,
+                "orth":"\u043f\u0435\u0440\u0435\u0434",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-ATTRIBUTE"
+              },
+              {
+                "id":68,
+                "orth":"\u0432\u0445\u043e\u0434\u043d\u044b\u043c\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-COMPONENT"
+              },
+              {
+                "id":69,
+                "orth":"\u043e\u0442\u0432\u0435\u0440\u0441\u0442\u0438\u044f\u043c\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-COMPONENT"
+              },
+              {
+                "id":70,
+                "orth":"\u0446\u0438\u043b\u0438\u043d\u0434\u0440\u043e\u0432",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-COMPONENT"
+              },
+              {
+                "id":71,
+                "orth":"\u043f\u043e\u0434\u0430\u0447\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-COMPONENT"
+              },
+              {
+                "id":72,
+                "orth":",",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":73,
+                "orth":"\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":74,
+                "orth":"\u0432\u044b\u043f\u0443\u0441\u043a\u043d\u043e\u0435",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-COMPONENT"
+              },
+              {
+                "id":75,
+                "orth":"\u043a\u043e\u043b\u0435\u043d\u043e",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-COMPONENT"
+              },
+              {
+                "id":76,
+                "orth":",",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":77,
+                "orth":"\u0441\u043e\u0435\u0434\u0438\u043d\u0435\u043d\u043d\u043e\u0435",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":78,
+                "orth":"\u043f\u043e\u0432\u043e\u0440\u043e\u0442\u043d\u044b\u043c",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-COMPONENT"
+              },
+              {
+                "id":79,
+                "orth":"\u0443\u0441\u0442\u0440\u043e\u0439\u0441\u0442\u0432\u043e\u043c",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-COMPONENT"
+              },
+              {
+                "id":80,
+                "orth":"\u0441",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":81,
+                "orth":"\u043d\u0430\u0433\u043d\u0435\u0442\u0430\u0442\u0435\u043b\u044c\u043d\u044b\u043c",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-COMPONENT"
+              },
+              {
+                "id":82,
+                "orth":"\u0442\u0440\u0443\u0431\u043e\u043f\u0440\u043e\u0432\u043e\u0434\u043e\u043c",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-COMPONENT"
+              },
+              {
+                "id":83,
+                "orth":".",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":84,
+                "orth":"\u0412\u0445\u043e\u0434\u043d\u044b\u0435",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-COMPONENT"
+              },
+              {
+                "id":85,
+                "orth":"\u043e\u0442\u0432\u0435\u0440\u0441\u0442\u0438\u044f",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-COMPONENT"
+              },
+              {
+                "id":86,
+                "orth":"\u0446\u0438\u043b\u0438\u043d\u0434\u0440\u043e\u0432",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-COMPONENT"
+              },
+              {
+                "id":87,
+                "orth":"\u043f\u043e\u0434\u0430\u0447\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-COMPONENT"
+              },
+              {
+                "id":88,
+                "orth":"\u0440\u0430\u0441\u043f\u043e\u043b\u043e\u0436\u0435\u043d\u044b",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":89,
+                "orth":"\u043f\u043e\u0437\u0430\u0434\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":90,
+                "orth":"\u0437\u0430\u0434\u043d\u0435\u0439",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-COMPONENT"
+              },
+              {
+                "id":91,
+                "orth":"\u0441\u0442\u0435\u043d\u043a\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-COMPONENT"
+              },
+              {
+                "id":92,
+                "orth":"\u0437\u0430\u0433\u0440\u0443\u0437\u043e\u0447\u043d\u043e\u0433\u043e",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-COMPONENT"
+              },
+              {
+                "id":93,
+                "orth":"\u0431\u0443\u043d\u043a\u0435\u0440\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-COMPONENT"
+              },
+              {
+                "id":94,
+                "orth":",",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":95,
+                "orth":"\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":96,
+                "orth":"\u0432\u044b\u043f\u0443\u0441\u043a\u043d\u043e\u0435",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-COMPONENT"
+              },
+              {
+                "id":97,
+                "orth":"\u043a\u043e\u043b\u0435\u043d\u043e",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-COMPONENT"
+              },
+              {
+                "id":98,
+                "orth":"\u0440\u0430\u0441\u043f\u043e\u043b\u043e\u0436\u0435\u043d\u043e",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":99,
+                "orth":"\u043c\u0435\u0436\u0434\u0443",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":100,
+                "orth":"\u0437\u0430\u0434\u043d\u0435\u0439",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-COMPONENT"
+              },
+              {
+                "id":101,
+                "orth":"\u0441\u0442\u0435\u043d\u043a\u043e\u0439",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-COMPONENT"
+              },
+              {
+                "id":102,
+                "orth":"\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":103,
+                "orth":"\u0432\u0430\u043b\u043e\u043c",
+                "space":" ",
+                "tag":"-",
+                "ner":"U-COMPONENT"
+              },
+              {
+                "id":104,
+                "orth":"\u043c\u0435\u0448\u0430\u043b\u043a\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"U-COMPONENT"
+              },
+              {
+                "id":105,
+                "orth":".",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":106,
+                "orth":"\u0412\u043f\u0443\u0441\u043a\u043d\u043e\u0435",
+                "space":" ",
+                "tag":"-",
+                "ner":"U-COMPONENT"
+              },
+              {
+                "id":107,
+                "orth":"\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":108,
+                "orth":"\u0432\u044b\u043f\u0443\u0441\u043a\u043d\u043e\u0435",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-COMPONENT"
+              },
+              {
+                "id":109,
+                "orth":"\u043a\u043e\u043b\u0435\u043d\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-COMPONENT"
+              },
+              {
+                "id":110,
+                "orth":"\u0442\u0440\u0443\u0431\u0447\u0430\u0442\u043e\u0433\u043e",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-COMPONENT"
+              },
+              {
+                "id":111,
+                "orth":"\u0437\u043e\u043b\u043e\u0442\u043d\u0438\u043a\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-COMPONENT"
+              },
+              {
+                "id":112,
+                "orth":"\u0438\u043c\u0435\u044e\u0442",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":113,
+                "orth":"L",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-ATTRIBUTE"
+              },
+              {
+                "id":114,
+                "orth":"-",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":115,
+                "orth":"\u043e\u0431\u0440\u0430\u0437\u043d\u0443\u044e",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":116,
+                "orth":"\u0444\u043e\u0440\u043c\u0443",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-ATTRIBUTE"
+              },
+              {
+                "id":117,
+                "orth":"\u0441",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":118,
+                "orth":"\u043f\u0435\u0440\u0435\u0433\u0438\u0431\u043e\u043c",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-ATTRIBUTE"
+              },
+              {
+                "id":119,
+                "orth":"\u043f\u0440\u0438\u043c\u0435\u0440\u043d\u043e",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":120,
+                "orth":"\u043f\u043e\u0434",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":121,
+                "orth":"\u043f\u0440\u044f\u043c\u044b\u043c",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":122,
+                "orth":"\u0443\u0433\u043b\u043e\u043c",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-ATTRIBUTE"
+              },
+              {
+                "id":123,
+                "orth":".",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":124,
+                "orth":"\u041e\u0441\u0435\u0432\u043e\u0439",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-ATTRIBUTE"
+              },
+              {
+                "id":125,
+                "orth":"\u0446\u0435\u043d\u0442\u0440",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-ATTRIBUTE"
+              },
+              {
+                "id":126,
+                "orth":"\u0432\u044b\u043f\u0443\u0441\u043a\u043d\u043e\u0433\u043e",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-COMPONENT"
+              },
+              {
+                "id":127,
+                "orth":"\u043a\u043e\u043b\u0435\u043d\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-COMPONENT"
+              },
+              {
+                "id":128,
+                "orth":"\u043d\u0430\u043a\u043b\u043e\u043d\u0435\u043d",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":129,
+                "orth":"\u0432",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":130,
+                "orth":"\u0432\u0435\u0440\u0442\u0438\u043a\u0430\u043b\u044c\u043d\u043e\u0439",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-ATTRIBUTE"
+              },
+              {
+                "id":131,
+                "orth":"\u043f\u043b\u043e\u0441\u043a\u043e\u0441\u0442\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-ATTRIBUTE"
+              },
+              {
+                "id":132,
+                "orth":"\u0432",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":133,
+                "orth":"\u0441\u0442\u043e\u0440\u043e\u043d\u0443",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":134,
+                "orth":"\u0437\u0430\u0434\u043d\u0435\u0439",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-COMPONENT"
+              },
+              {
+                "id":135,
+                "orth":"\u0441\u0442\u0435\u043d\u043a\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-COMPONENT"
+              },
+              {
+                "id":136,
+                "orth":"\u0437\u0430\u0433\u0440\u0443\u0437\u043e\u0447\u043d\u043e\u0433\u043e",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-COMPONENT"
+              },
+              {
+                "id":137,
+                "orth":"\u0431\u0443\u043d\u043a\u0435\u0440\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-COMPONENT"
+              },
+              {
+                "id":138,
+                "orth":".",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":139,
+                "orth":"\u0412\u043f\u0443\u0441\u043a\u043d\u043e\u0435",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-COMPONENT"
+              },
+              {
+                "id":140,
+                "orth":"\u043a\u043e\u043b\u0435\u043d\u043e",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-COMPONENT"
+              },
+              {
+                "id":141,
+                "orth":"L",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-ATTRIBUTE"
+              },
+              {
+                "id":142,
+                "orth":"-",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":143,
+                "orth":"\u043e\u0431\u0440\u0430\u0437\u043d\u043e\u0433\u043e",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":144,
+                "orth":"\u0443\u0433\u043b\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-ATTRIBUTE"
+              },
+              {
+                "id":145,
+                "orth":"\u043e\u0440\u0438\u0435\u043d\u0442\u0438\u0440\u043e\u0432\u0430\u043d\u043e",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":146,
+                "orth":"\u0432\u043d\u0438\u0437",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":147,
+                "orth":".",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":148,
+                "orth":"\u0421\u043e\u0437\u0434\u0430\u0435\u0442\u0441\u044f",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":149,
+                "orth":"\u0443\u0434\u043e\u0431\u043d\u0430\u044f",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":150,
+                "orth":"\u0440\u0430\u0431\u043e\u0442\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":151,
+                "orth":"\u0443\u0441\u0442\u0440\u043e\u0439\u0441\u0442\u0432\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":152,
+                "orth":",",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":153,
+                "orth":"\u0432",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":154,
+                "orth":"\u0431\u0443\u043d\u043a\u0435\u0440\u0435",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":155,
+                "orth":"\u043d\u0435",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":156,
+                "orth":"\u043e\u0441\u0442\u0430\u0435\u0442\u0441\u044f",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":157,
+                "orth":"\u043d\u0438\u043a\u0430\u043a\u0438\u0445",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":158,
+                "orth":"\u043e\u0441\u0442\u0430\u0442\u043a\u043e\u0432",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":159,
+                "orth":"\u0431\u0435\u0442\u043e\u043d\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":160,
+                "orth":".",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":161,
+                "orth":"6",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":162,
+                "orth":"\u0437.\u043f",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":163,
+                "orth":".",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":164,
+                "orth":"\u0444",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":165,
+                "orth":"-",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":166,
+                "orth":"\u043b\u044b",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":167,
+                "orth":",",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":168,
+                "orth":"3",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":169,
+                "orth":"\u0438\u043b",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":170,
+                "orth":".",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              }
+            ],
+            "brackets":[
+
+            ]
+          }
+        ],
+        "cats":[
+
+        ],
+        "entities":[
+          [
+            153,
+            188,
+            "SYSTEM"
+          ],
+          [
+            198,
+            216,
+            "COMPONENT"
+          ],
+          [
+            221,
+            237,
+            "ATTRIBUTE"
+          ],
+          [
+            240,
+            247,
+            "COMPONENT"
+          ],
+          [
+            250,
+            255,
+            "COMPONENT"
+          ],
+          [
+            258,
+            278,
+            "COMPONENT"
+          ],
+          [
+            302,
+            321,
+            "COMPONENT"
+          ],
+          [
+            341,
+            426,
+            "ATTRIBUTE"
+          ],
+          [
+            429,
+            447,
+            "COMPONENT"
+          ],
+          [
+            457,
+            472,
+            "COMPONENT"
+          ],
+          [
+            475,
+            511,
+            "ATTRIBUTE"
+          ],
+          [
+            512,
+            532,
+            "COMPONENT"
+          ],
+          [
+            533,
+            549,
+            "COMPONENT"
+          ],
+          [
+            554,
+            570,
+            "COMPONENT"
+          ],
+          [
+            585,
+            607,
+            "COMPONENT"
+          ],
+          [
+            610,
+            638,
+            "COMPONENT"
+          ],
+          [
+            641,
+            658,
+            "COMPONENT"
+          ],
+          [
+            659,
+            675,
+            "COMPONENT"
+          ],
+          [
+            695,
+            708,
+            "COMPONENT"
+          ],
+          [
+            709,
+            729,
+            "COMPONENT"
+          ],
+          [
+            734,
+            750,
+            "COMPONENT"
+          ],
+          [
+            769,
+            783,
+            "COMPONENT"
+          ],
+          [
+            786,
+            791,
+            "COMPONENT"
+          ],
+          [
+            792,
+            799,
+            "COMPONENT"
+          ],
+          [
+            802,
+            810,
+            "COMPONENT"
+          ],
+          [
+            813,
+            829,
+            "COMPONENT"
+          ],
+          [
+            830,
+            850,
+            "COMPONENT"
+          ],
+          [
+            857,
+            875,
+            "ATTRIBUTE"
+          ],
+          [
+            878,
+            913,
+            "ATTRIBUTE"
+          ],
+          [
+            916,
+            928,
+            "ATTRIBUTE"
+          ],
+          [
+            929,
+            946,
+            "COMPONENT"
+          ],
+          [
+            958,
+            980,
+            "ATTRIBUTE"
+          ],
+          [
+            991,
+            1004,
+            "COMPONENT"
+          ],
+          [
+            1005,
+            1025,
+            "COMPONENT"
+          ],
+          [
+            1028,
+            1043,
+            "COMPONENT"
+          ],
+          [
+            1044,
+            1062,
+            "ATTRIBUTE"
+          ]
+        ],
+        "links":[
+
+        ]
+      },
+      {
+        "raw":null,
+        "sentences":[
+          {
+            "tokens":[
+              {
+                "id":0,
+                "orth":"\u0418\u0437\u043e\u0431\u0440\u0435\u0442\u0435\u043d\u0438\u0435",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":1,
+                "orth":"\u043e\u0442\u043d\u043e\u0441\u0438\u0442\u0441\u044f",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":2,
+                "orth":"\u043a",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":3,
+                "orth":"\u0443\u0441\u0442\u0440\u043e\u0439\u0441\u0442\u0432\u0430\u043c",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":4,
+                "orth":"\u0434\u043b\u044f",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":5,
+                "orth":"\u043f\u043e\u0434\u044a\u0435\u043c\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":6,
+                "orth":"\u0436\u0438\u0434\u043a\u043e\u0441\u0442\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":7,
+                "orth":"\u0438\u0437",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":8,
+                "orth":"\u0441\u043a\u0432\u0430\u0436\u0438\u043d",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":9,
+                "orth":"\u0434\u043b\u044f",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":10,
+                "orth":"\u0438\u0441\u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u043d\u0438\u044f",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":11,
+                "orth":"\u0432",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":12,
+                "orth":"\u043d\u0435\u0444\u0442\u0435\u0434\u043e\u0431\u044b\u0432\u0430\u044e\u0449\u0435\u0439",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":13,
+                "orth":"\u043f\u0440\u043e\u043c\u044b\u0448\u043b\u0435\u043d\u043d\u043e\u0441\u0442\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":14,
+                "orth":"\u0434\u043b\u044f",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":15,
+                "orth":"\u0434\u043e\u0431\u044b\u0447\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":16,
+                "orth":"\u043d\u0435\u0444\u0442\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":17,
+                "orth":".",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":18,
+                "orth":"\u041f\u0440\u0438\u0432\u043e\u0434",
+                "space":" ",
+                "tag":"-",
+                "ner":"U-SYSTEM"
+              },
+              {
+                "id":19,
+                "orth":"\u0441\u043e\u0434\u0435\u0440\u0436\u0438\u0442",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":20,
+                "orth":"\u0434\u0432\u0438\u0433\u0430\u0442\u0435\u043b\u044c",
+                "space":" ",
+                "tag":"-",
+                "ner":"U-COMPONENT"
+              },
+              {
+                "id":21,
+                "orth":",",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":22,
+                "orth":"\u0440\u0435\u0434\u0443\u043a\u0442\u043e\u0440",
+                "space":" ",
+                "tag":"-",
+                "ner":"U-COMPONENT"
+              },
+              {
+                "id":23,
+                "orth":",",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":24,
+                "orth":"\u043c\u0435\u0445\u0430\u043d\u0438\u0437\u043c",
+                "space":" ",
+                "tag":"-",
+                "ner":"U-COMPONENT"
+              },
+              {
+                "id":25,
+                "orth":",",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":26,
+                "orth":"\u043f\u0440\u0435\u043e\u0431\u0440\u0430\u0437\u0443\u044e\u0449\u0438\u0439",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-ATTRIBUTE"
+              },
+              {
+                "id":27,
+                "orth":"\u0432\u0440\u0430\u0449\u0430\u0442\u0435\u043b\u044c\u043d\u043e\u0435",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":28,
+                "orth":"\u0434\u0432\u0438\u0436\u0435\u043d\u0438\u0435",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":29,
+                "orth":"\u0432",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":30,
+                "orth":"\u0432\u043e\u0437\u0432\u0440\u0430\u0442\u043d\u043e",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":31,
+                "orth":"-",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":32,
+                "orth":"\u043f\u043e\u0441\u0442\u0443\u043f\u0430\u0442\u0435\u043b\u044c\u043d\u043e\u0435",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-ATTRIBUTE"
+              },
+              {
+                "id":33,
+                "orth":".",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":34,
+                "orth":"\u041e\u0441\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"U-COMPONENT"
+              },
+              {
+                "id":35,
+                "orth":"\u043f\u0440\u0435\u043e\u0431\u0440\u0430\u0437\u0443\u044e\u0449\u0435\u0433\u043e",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-COMPONENT"
+              },
+              {
+                "id":36,
+                "orth":"\u043c\u0435\u0445\u0430\u043d\u0438\u0437\u043c\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-COMPONENT"
+              },
+              {
+                "id":37,
+                "orth":",",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":38,
+                "orth":"\u043f\u0440\u043e\u0442\u0438\u0432\u043e\u0432\u0435\u0441\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"U-COMPONENT"
+              },
+              {
+                "id":39,
+                "orth":"\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":40,
+                "orth":"\u0433\u0438\u0431\u043a\u043e\u0433\u043e",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-COMPONENT"
+              },
+              {
+                "id":41,
+                "orth":"\u0437\u0432\u0435\u043d\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-COMPONENT"
+              },
+              {
+                "id":42,
+                "orth":"\u043d\u0430\u0445\u043e\u0434\u044f\u0442\u0441\u044f",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":43,
+                "orth":"\u0432\u0431\u043b\u0438\u0437\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":44,
+                "orth":"\u043e\u0434\u043d\u043e\u0439",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":45,
+                "orth":"\u0432\u0435\u0440\u0442\u0438\u043a\u0430\u043b\u044c\u043d\u043e\u0439",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-COMPONENT"
+              },
+              {
+                "id":46,
+                "orth":"\u043f\u043b\u043e\u0441\u043a\u043e\u0441\u0442\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-COMPONENT"
+              },
+              {
+                "id":47,
+                "orth":".",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":48,
+                "orth":"\u0412\u0435\u0440\u0445\u043d\u0438\u0439",
+                "space":" ",
+                "tag":"-",
+                "ner":"U-ATTRIBUTE"
+              },
+              {
+                "id":49,
+                "orth":"\u0432\u0435\u0434\u043e\u043c\u044b\u0439",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-COMPONENT"
+              },
+              {
+                "id":50,
+                "orth":"\u0448\u043a\u0438\u0432",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-COMPONENT"
+              },
+              {
+                "id":51,
+                "orth":"\u0443\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":52,
+                "orth":"\u0432",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":53,
+                "orth":"\u043a\u043e\u0440\u043f\u0443\u0441\u0435",
+                "space":" ",
+                "tag":"-",
+                "ner":"U-COMPONENT"
+              },
+              {
+                "id":54,
+                "orth":"\u0441",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":55,
+                "orth":"\u0432\u043e\u0437\u043c\u043e\u0436\u043d\u043e\u0441\u0442\u044c\u044e",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":56,
+                "orth":"\u0432\u0440\u0430\u0449\u0435\u043d\u0438\u044f",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-ATTRIBUTE"
+              },
+              {
+                "id":57,
+                "orth":"\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":58,
+                "orth":"\u043e\u0433\u0440\u0430\u043d\u0438\u0447\u0435\u043d\u043d\u043e\u0433\u043e",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":59,
+                "orth":"\u043f\u0435\u0440\u0435\u043c\u0435\u0449\u0435\u043d\u0438\u044f",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":60,
+                "orth":"\u0432\u0434\u043e\u043b\u044c",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":61,
+                "orth":"\u043e\u0441\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":62,
+                "orth":"\u043f\u0440\u0435\u043e\u0431\u0440\u0430\u0437\u0443\u044e\u0449\u0435\u0433\u043e",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":63,
+                "orth":"\u043c\u0435\u0445\u0430\u043d\u0438\u0437\u043c\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":64,
+                "orth":"\u0434\u043b\u044f",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":65,
+                "orth":"\u0440\u0435\u0433\u0443\u043b\u0438\u0440\u043e\u0432\u0430\u043d\u0438\u044f",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":66,
+                "orth":"\u043d\u0430\u0442\u044f\u0436\u0435\u043d\u0438\u044f",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":67,
+                "orth":"\u043d\u0435\u043f\u0440\u0435\u0440\u044b\u0432\u043d\u043e\u0433\u043e",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":68,
+                "orth":"\u0433\u0438\u0431\u043a\u043e\u0433\u043e",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":69,
+                "orth":"\u0437\u0432\u0435\u043d\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":70,
+                "orth":"\u043f\u0440\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":71,
+                "orth":"\u043f\u043e\u043c\u043e\u0449\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":72,
+                "orth":"\u043d\u0430\u0442\u044f\u0436\u043d\u043e\u0433\u043e",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":73,
+                "orth":"\u043c\u0435\u0445\u0430\u043d\u0438\u0437\u043c\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-ATTRIBUTE"
+              },
+              {
+                "id":74,
+                "orth":".",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":75,
+                "orth":"\u041c\u0435\u0445\u0430\u043d\u0438\u0437\u043c",
+                "space":" ",
+                "tag":"-",
+                "ner":"U-COMPONENT"
+              },
+              {
+                "id":76,
+                "orth":"\u0441\u043e\u0441\u0442\u043e\u0438\u0442",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":77,
+                "orth":"\u0438\u0437",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":78,
+                "orth":"\u043f\u043e\u0434\u0432\u0438\u0436\u043d\u043e\u0433\u043e",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-COMPONENT"
+              },
+              {
+                "id":79,
+                "orth":"\u043a\u043e\u0440\u043f\u0443\u0441\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-COMPONENT"
+              },
+              {
+                "id":80,
+                "orth":"\u0441",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":81,
+                "orth":"\u043e\u0441\u044c\u044e",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-COMPONENT"
+              },
+              {
+                "id":82,
+                "orth":"\u0448\u043a\u0438\u0432\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-COMPONENT"
+              },
+              {
+                "id":83,
+                "orth":",",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":84,
+                "orth":"\u0443\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d\u043d\u043e\u0433\u043e",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":85,
+                "orth":"\u043d\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":86,
+                "orth":"\u043f\u0440\u043e\u0434\u043e\u043b\u044c\u043d\u044b\u0445",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-COMPONENT"
+              },
+              {
+                "id":87,
+                "orth":"\u0441\u0430\u043b\u0430\u0437\u043a\u0430\u0445",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-COMPONENT"
+              },
+              {
+                "id":88,
+                "orth":"\u043a\u043e\u0440\u043f\u0443\u0441\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"U-COMPONENT"
+              },
+              {
+                "id":89,
+                "orth":"\u043f\u0440\u0438\u0432\u043e\u0434\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"U-COMPONENT"
+              },
+              {
+                "id":90,
+                "orth":"\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":91,
+                "orth":"\u0441\u043e\u0435\u0434\u0438\u043d\u0435\u043d\u043d\u043e\u0433\u043e",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":92,
+                "orth":"\u0441",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":93,
+                "orth":"\u0442\u043e\u043b\u043a\u0430\u0442\u0435\u043b\u0435\u043c",
+                "space":" ",
+                "tag":"-",
+                "ner":"U-COMPONENT"
+              },
+              {
+                "id":94,
+                "orth":".",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":95,
+                "orth":"\u0422\u043e\u043b\u043a\u0430\u0442\u0435\u043b\u044c",
+                "space":" ",
+                "tag":"-",
+                "ner":"U-COMPONENT"
+              },
+              {
+                "id":96,
+                "orth":"\u0432\u044b\u043f\u043e\u043b\u043d\u0435\u043d",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":97,
+                "orth":"\u0432",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":98,
+                "orth":"\u0432\u0438\u0434\u0435",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":99,
+                "orth":"\u0432\u0438\u043d\u0442\u043e\u0432\u043e\u0433\u043e",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-COMPONENT"
+              },
+              {
+                "id":100,
+                "orth":"\u0434\u043e\u043c\u043a\u0440\u0430\u0442\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-COMPONENT"
+              },
+              {
+                "id":101,
+                "orth":",",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":102,
+                "orth":"\u0441\u043e\u0441\u0442\u043e\u044f\u0449\u0435\u0433\u043e",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":103,
+                "orth":"\u0438\u0437",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":104,
+                "orth":"\u043e\u0441\u043d\u043e\u0432\u0430\u043d\u0438\u0439",
+                "space":" ",
+                "tag":"-",
+                "ner":"U-COMPONENT"
+              },
+              {
+                "id":105,
+                "orth":"\u0434\u043e\u043c\u043a\u0440\u0430\u0442\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"U-COMPONENT"
+              },
+              {
+                "id":106,
+                "orth":",",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":107,
+                "orth":"\u0441\u043e\u0435\u0434\u0438\u043d\u0435\u043d\u043d\u044b\u0445",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":108,
+                "orth":"\u0448\u0430\u0440\u043d\u0438\u0440\u0430\u043c\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"U-COMPONENT"
+              },
+              {
+                "id":109,
+                "orth":"\u0432",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":110,
+                "orth":"\u0432\u0438\u0434\u0435",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":111,
+                "orth":"\u0440\u043e\u043c\u0431\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"U-COMPONENT"
+              },
+              {
+                "id":112,
+                "orth":".",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":113,
+                "orth":"\u041f\u0440\u043e\u0442\u0438\u0432\u043e\u043f\u043e\u043b\u043e\u0436\u043d\u044b\u0435",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-COMPONENT"
+              },
+              {
+                "id":114,
+                "orth":"\u0443\u0433\u043b\u044b",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-COMPONENT"
+              },
+              {
+                "id":115,
+                "orth":"\u0440\u043e\u043c\u0431\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"U-COMPONENT"
+              },
+              {
+                "id":116,
+                "orth":"\u0432\u044b\u043f\u043e\u043b\u043d\u0435\u043d\u044b",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":117,
+                "orth":"\u0441",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":118,
+                "orth":"\u0432\u043e\u0437\u043c\u043e\u0436\u043d\u043e\u0441\u0442\u044c\u044e",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":119,
+                "orth":"\u0441\u0431\u043b\u0438\u0436\u0435\u043d\u0438\u044f",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-ATTRIBUTE"
+              },
+              {
+                "id":120,
+                "orth":"\u0438\u043b\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":121,
+                "orth":"\u0440\u0430\u0441\u0445\u043e\u0436\u0434\u0435\u043d\u0438\u044f",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-ATTRIBUTE"
+              },
+              {
+                "id":122,
+                "orth":"\u043f\u043e\u0434",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":123,
+                "orth":"\u0434\u0435\u0439\u0441\u0442\u0432\u0438\u0435\u043c",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":124,
+                "orth":"\u0432\u0438\u043d\u0442\u043e\u0432\u043e\u0439",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-COMPONENT"
+              },
+              {
+                "id":125,
+                "orth":"\u043f\u0430\u0440\u044b",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-COMPONENT"
+              },
+              {
+                "id":126,
+                "orth":".",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":127,
+                "orth":"\u041e\u0434\u043d\u043e",
+                "space":" ",
+                "tag":"-",
+                "ner":"U-ATTRIBUTE"
+              },
+              {
+                "id":128,
+                "orth":"\u043e\u0441\u043d\u043e\u0432\u0430\u043d\u0438\u0435",
+                "space":" ",
+                "tag":"-",
+                "ner":"U-COMPONENT"
+              },
+              {
+                "id":129,
+                "orth":"\u0434\u043e\u043c\u043a\u0440\u0430\u0442\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"U-COMPONENT"
+              },
+              {
+                "id":130,
+                "orth":"\u0437\u0430\u0444\u0438\u043a\u0441\u0438\u0440\u043e\u0432\u0430\u043d\u043e",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":131,
+                "orth":"\u043e\u0442\u043d\u043e\u0441\u0438\u0442\u0435\u043b\u044c\u043d\u043e",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":132,
+                "orth":"\u043a\u043e\u0440\u043f\u0443\u0441\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"U-COMPONENT"
+              },
+              {
+                "id":133,
+                "orth":",",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":134,
+                "orth":"\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":135,
+                "orth":"\u0434\u0440\u0443\u0433\u043e\u0435",
+                "space":" ",
+                "tag":"-",
+                "ner":"U-ATTRIBUTE"
+              },
+              {
+                "id":136,
+                "orth":"\u043e\u0441\u043d\u043e\u0432\u0430\u043d\u0438\u0435",
+                "space":" ",
+                "tag":"-",
+                "ner":"U-COMPONENT"
+              },
+              {
+                "id":137,
+                "orth":"-",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":138,
+                "orth":"\u043e\u0442\u043d\u043e\u0441\u0438\u0442\u0435\u043b\u044c\u043d\u043e",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":139,
+                "orth":"\u043f\u043e\u0434\u0432\u0438\u0436\u043d\u043e\u0433\u043e",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-COMPONENT"
+              },
+              {
+                "id":140,
+                "orth":"\u043a\u043e\u0440\u043f\u0443\u0441\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-COMPONENT"
+              },
+              {
+                "id":141,
+                "orth":".",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":142,
+                "orth":"\u0412\u0438\u043d\u0442",
+                "space":" ",
+                "tag":"-",
+                "ner":"U-COMPONENT"
+              },
+              {
+                "id":143,
+                "orth":"\u0432\u0438\u043d\u0442\u043e\u0432\u043e\u0439",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-COMPONENT"
+              },
+              {
+                "id":144,
+                "orth":"\u043f\u0430\u0440\u044b",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-COMPONENT"
+              },
+              {
+                "id":145,
+                "orth":"\u0441\u043e\u0435\u0434\u0438\u043d\u0435\u043d",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":146,
+                "orth":"\u0441",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":147,
+                "orth":"\u044d\u043b\u0435\u043a\u0442\u0440\u0438\u0447\u0435\u0441\u043a\u0438\u043c",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-COMPONENT"
+              },
+              {
+                "id":148,
+                "orth":"\u043f\u0440\u0438\u0432\u043e\u0434\u043e\u043c",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-COMPONENT"
+              },
+              {
+                "id":149,
+                "orth":"\u0434\u043b\u044f",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":150,
+                "orth":"\u043f\u0435\u0440\u0435\u043c\u0435\u0449\u0435\u043d\u0438\u044f",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-ATTRIBUTE"
+              },
+              {
+                "id":151,
+                "orth":"\u043e\u0441\u043d\u043e\u0432\u0430\u043d\u0438\u044f",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":152,
+                "orth":"\u0434\u043e\u043c\u043a\u0440\u0430\u0442\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":153,
+                "orth":"\u0441",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":154,
+                "orth":"\u043f\u043e\u0434\u0432\u0438\u0436\u043d\u043e\u0439",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":155,
+                "orth":"\u0447\u0430\u0441\u0442\u044c\u044e",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":156,
+                "orth":"\u043d\u0430\u0442\u044f\u0436\u043d\u043e\u0433\u043e",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":157,
+                "orth":"\u043c\u0435\u0445\u0430\u043d\u0438\u0437\u043c\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":158,
+                "orth":"\u043f\u0440\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":159,
+                "orth":"\u043e\u0441\u043b\u0430\u0431\u043b\u0435\u043d\u0438\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":160,
+                "orth":"\u043d\u0430\u0442\u044f\u0436\u0435\u043d\u0438\u044f",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":161,
+                "orth":"\u0433\u0438\u0431\u043a\u043e\u0433\u043e",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":162,
+                "orth":"\u0437\u0432\u0435\u043d\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":163,
+                "orth":"\u043d\u0438\u0436\u0435",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":164,
+                "orth":"\u0432\u044b\u0431\u0440\u0430\u043d\u043d\u043e\u0439",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":165,
+                "orth":"\u0432\u0435\u043b\u0438\u0447\u0438\u043d\u044b",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":166,
+                "orth":"\u0443\u0441\u0438\u043b\u0438\u044f",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":167,
+                "orth":"\u043d\u0430\u0442\u044f\u0436\u0435\u043d\u0438\u044f",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":168,
+                "orth":"\u0433\u0438\u0431\u043a\u043e\u0433\u043e",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-ATTRIBUTE"
+              },
+              {
+                "id":169,
+                "orth":"\u0437\u0432\u0435\u043d\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-ATTRIBUTE"
+              },
+              {
+                "id":170,
+                "orth":".",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":171,
+                "orth":"\u0421\u043e\u0434\u0435\u0440\u0436\u0438\u0442",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":172,
+                "orth":"\u0434\u0430\u0442\u0447\u0438\u043a",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-COMPONENT"
+              },
+              {
+                "id":173,
+                "orth":"\u043d\u0430\u0433\u0440\u0443\u0437\u043a\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-COMPONENT"
+              },
+              {
+                "id":174,
+                "orth":",",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":175,
+                "orth":"\u0444\u0443\u043d\u043a\u0446\u0438\u043e\u043d\u0430\u043b\u044c\u043d\u043e",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":176,
+                "orth":"\u0441\u0432\u044f\u0437\u0430\u043d\u043d\u044b\u0439",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":177,
+                "orth":"\u0441",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":178,
+                "orth":"\u0431\u043b\u043e\u043a\u043e\u043c",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-COMPONENT"
+              },
+              {
+                "id":179,
+                "orth":"\u0443\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u0438\u044f",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-COMPONENT"
+              },
+              {
+                "id":180,
+                "orth":".",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":181,
+                "orth":"\u0410\u0432\u0442\u043e\u043c\u0430\u0442\u0438\u0447\u0435\u0441\u043a\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":182,
+                "orth":"\u043f\u043e\u0434\u0434\u0435\u0440\u0436\u0438\u0432\u0430\u0435\u0442\u0441\u044f",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":183,
+                "orth":"\u043f\u043e\u0441\u0442\u043e\u044f\u043d\u043d\u043e\u0435",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":184,
+                "orth":"\u043d\u0430\u0442\u044f\u0436\u0435\u043d\u0438\u0435",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":185,
+                "orth":"\u0433\u0438\u0431\u043a\u043e\u0433\u043e",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":186,
+                "orth":"\u0437\u0432\u0435\u043d\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":187,
+                "orth":"\u043f\u0440\u0435\u043e\u0431\u0440\u0430\u0437\u0443\u044e\u0449\u0435\u0433\u043e",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":188,
+                "orth":"\u043c\u0435\u0445\u0430\u043d\u0438\u0437\u043c\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":189,
+                "orth":"\u0441",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":190,
+                "orth":"\u0434\u0438\u0441\u0442\u0430\u043d\u0446\u0438\u043e\u043d\u043d\u044b\u043c",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":191,
+                "orth":"\u0434\u0438\u0430\u0433\u043d\u043e\u0441\u0442\u0438\u0440\u043e\u0432\u0430\u043d\u0438\u0435\u043c",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":192,
+                "orth":"\u0435\u0433\u043e",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":193,
+                "orth":"\u0440\u0430\u0431\u043e\u0442\u044b",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":194,
+                "orth":",",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":195,
+                "orth":"\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":196,
+                "orth":"\u0442\u0430\u043a\u0436\u0435",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":197,
+                "orth":"\u0438\u0441\u043a\u043b\u044e\u0447\u0430\u0435\u0442\u0441\u044f",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":198,
+                "orth":"\u0432\u043b\u0438\u044f\u043d\u0438\u0435",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":199,
+                "orth":"\u043c\u043e\u043c\u0435\u043d\u0442\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":200,
+                "orth":"\u0441\u0442\u0440\u0430\u0433\u0438\u0432\u0430\u043d\u0438\u044f",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":201,
+                "orth":"\u043d\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":202,
+                "orth":"\u0440\u0430\u0431\u043e\u0442\u043e\u0441\u043f\u043e\u0441\u043e\u0431\u043d\u043e\u0441\u0442\u044c",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":203,
+                "orth":"\u043d\u0430\u0442\u044f\u0436\u043d\u043e\u0433\u043e",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":204,
+                "orth":"\u043c\u0435\u0445\u0430\u043d\u0438\u0437\u043c\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":205,
+                "orth":".",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":206,
+                "orth":"4",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":207,
+                "orth":"\u0438\u043b",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":208,
+                "orth":".",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              }
+            ],
+            "brackets":[
+
+            ]
+          }
+        ],
+        "cats":[
+
+        ],
+        "entities":[
+          [
+            138,
+            144,
+            "SYSTEM"
+          ],
+          [
+            154,
+            163,
+            "COMPONENT"
+          ],
+          [
+            166,
+            174,
+            "COMPONENT"
+          ],
+          [
+            177,
+            185,
+            "COMPONENT"
+          ],
+          [
+            188,
+            252,
+            "ATTRIBUTE"
+          ],
+          [
+            255,
+            258,
+            "COMPONENT"
+          ],
+          [
+            259,
+            283,
+            "COMPONENT"
+          ],
+          [
+            286,
+            297,
+            "COMPONENT"
+          ],
+          [
+            300,
+            313,
+            "COMPONENT"
+          ],
+          [
+            337,
+            359,
+            "COMPONENT"
+          ],
+          [
+            362,
+            369,
+            "ATTRIBUTE"
+          ],
+          [
+            370,
+            382,
+            "COMPONENT"
+          ],
+          [
+            396,
+            403,
+            "COMPONENT"
+          ],
+          [
+            419,
+            576,
+            "ATTRIBUTE"
+          ],
+          [
+            579,
+            587,
+            "COMPONENT"
+          ],
+          [
+            599,
+            617,
+            "COMPONENT"
+          ],
+          [
+            620,
+            630,
+            "COMPONENT"
+          ],
+          [
+            651,
+            670,
+            "COMPONENT"
+          ],
+          [
+            671,
+            678,
+            "COMPONENT"
+          ],
+          [
+            679,
+            686,
+            "COMPONENT"
+          ],
+          [
+            704,
+            714,
+            "COMPONENT"
+          ],
+          [
+            717,
+            726,
+            "COMPONENT"
+          ],
+          [
+            743,
+            761,
+            "COMPONENT"
+          ],
+          [
+            778,
+            787,
+            "COMPONENT"
+          ],
+          [
+            788,
+            796,
+            "COMPONENT"
+          ],
+          [
+            811,
+            820,
+            "COMPONENT"
+          ],
+          [
+            828,
+            833,
+            "COMPONENT"
+          ],
+          [
+            836,
+            856,
+            "COMPONENT"
+          ],
+          [
+            857,
+            862,
+            "COMPONENT"
+          ],
+          [
+            888,
+            913,
+            "ATTRIBUTE"
+          ],
+          [
+            928,
+            941,
+            "COMPONENT"
+          ],
+          [
+            944,
+            948,
+            "ATTRIBUTE"
+          ],
+          [
+            949,
+            958,
+            "COMPONENT"
+          ],
+          [
+            959,
+            967,
+            "COMPONENT"
+          ],
+          [
+            995,
+            1002,
+            "COMPONENT"
+          ],
+          [
+            1007,
+            1013,
+            "ATTRIBUTE"
+          ],
+          [
+            1014,
+            1023,
+            "COMPONENT"
+          ],
+          [
+            1039,
+            1057,
+            "COMPONENT"
+          ],
+          [
+            1060,
+            1064,
+            "COMPONENT"
+          ],
+          [
+            1065,
+            1078,
+            "COMPONENT"
+          ],
+          [
+            1090,
+            1112,
+            "COMPONENT"
+          ],
+          [
+            1117,
+            1280,
+            "ATTRIBUTE"
+          ],
+          [
+            1292,
+            1307,
+            "COMPONENT"
+          ],
+          [
+            1336,
+            1353,
+            "COMPONENT"
+          ]
+        ],
+        "links":[
+
+        ]
+      },
+      {
+        "raw":null,
+        "sentences":[
+          {
+            "tokens":[
+              {
+                "id":0,
+                "orth":"\u041f\u043e\u043b\u0435\u0437\u043d\u0430\u044f",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":1,
+                "orth":"\u043c\u043e\u0434\u0435\u043b\u044c",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":2,
+                "orth":"\u043e\u0442\u043d\u043e\u0441\u0438\u0442\u0441\u044f",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":3,
+                "orth":"\u043a",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":4,
+                "orth":"\u043e\u0431\u043b\u0430\u0441\u0442\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":5,
+                "orth":"\u0433\u0438\u0434\u0440\u043e\u043c\u0430\u0448\u0438\u043d\u043e\u0441\u0442\u0440\u043e\u0435\u043d\u0438\u044f",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":6,
+                "orth":"\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":7,
+                "orth":"\u043f\u0440\u0435\u0434\u043d\u0430\u0437\u043d\u0430\u0447\u0435\u043d\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":8,
+                "orth":"\u0434\u043b\u044f",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":9,
+                "orth":"\u0438\u0441\u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u043d\u0438\u044f",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":10,
+                "orth":"\u0432",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":11,
+                "orth":"\u043d\u0430\u0441\u043e\u0441\u0430\u0445",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":12,
+                "orth":"\u0432\u044b\u0441\u043e\u043a\u043e\u0433\u043e",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":13,
+                "orth":"\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":14,
+                "orth":"\u0441\u0432\u0435\u0440\u0445\u0432\u044b\u0441\u043e\u043a\u043e\u0433\u043e",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":15,
+                "orth":"\u0434\u0430\u0432\u043b\u0435\u043d\u0438\u044f",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":16,
+                "orth":".",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":17,
+                "orth":"\u0422\u0435\u0445\u043d\u0438\u0447\u0435\u0441\u043a\u0438\u0439",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":18,
+                "orth":"\u0440\u0435\u0437\u0443\u043b\u044c\u0442\u0430\u0442",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":19,
+                "orth":"-",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":20,
+                "orth":"\u0441\u043d\u0438\u0436\u0435\u043d\u0438\u0435",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":21,
+                "orth":"\u0438\u043d\u0442\u0435\u043d\u0441\u0438\u0432\u043d\u043e\u0441\u0442\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":22,
+                "orth":"\u0438\u0437\u043d\u043e\u0441\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":23,
+                "orth":"\u0434\u0435\u0442\u0430\u043b\u0435\u0439",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":24,
+                "orth":"\u043a\u043b\u0430\u043f\u0430\u043d\u043d\u043e\u0439",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":25,
+                "orth":"\u0433\u0440\u0443\u043f\u043f\u044b",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":26,
+                "orth":"\u043d\u0430\u0441\u043e\u0441\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":27,
+                "orth":".",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":28,
+                "orth":"\u041f\u043e\u043b\u0435\u0437\u043d\u0430\u044f",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":29,
+                "orth":"\u043c\u043e\u0434\u0435\u043b\u044c",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":30,
+                "orth":"\u0440\u0430\u0441\u043a\u0440\u044b\u0432\u0430\u0435\u0442",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":31,
+                "orth":"\u043a\u043b\u0430\u043f\u0430\u043d\u043d\u0443\u044e",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-SYSTEM"
+              },
+              {
+                "id":32,
+                "orth":"\u0433\u0440\u0443\u043f\u043f\u0443",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-SYSTEM"
+              },
+              {
+                "id":33,
+                "orth":"\u043d\u0430\u0441\u043e\u0441\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-SYSTEM"
+              },
+              {
+                "id":34,
+                "orth":",",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":35,
+                "orth":"\u0441\u043e\u0441\u0442\u043e\u044f\u0449\u0443\u044e",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":36,
+                "orth":"\u0438\u0437",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":37,
+                "orth":"\u0441\u0435\u0434\u043b\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"U-COMPONENT"
+              },
+              {
+                "id":38,
+                "orth":"\u0441",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":39,
+                "orth":"\u0446\u0435\u043d\u0442\u0440\u0430\u043b\u044c\u043d\u044b\u043c",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-COMPONENT"
+              },
+              {
+                "id":40,
+                "orth":"\u043e\u0441\u0435\u0432\u044b\u043c",
+                "space":" ",
+                "tag":"-",
+                "ner":"I-COMPONENT"
+              },
+              {
+                "id":41,
+                "orth":"\u043a\u0430\u043d\u0430\u043b\u043e\u043c",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-COMPONENT"
+              },
+              {
+                "id":42,
+                "orth":",",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":43,
+                "orth":"\u0432",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":44,
+                "orth":"\u043a\u043e\u0442\u043e\u0440\u044b\u0439",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":45,
+                "orth":"\u0441",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":46,
+                "orth":"\u043f\u0440\u043e\u0442\u0438\u0432\u043e\u043f\u043e\u043b\u043e\u0436\u043d\u044b\u0445",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-ATTRIBUTE"
+              },
+              {
+                "id":47,
+                "orth":"\u0441\u0442\u043e\u0440\u043e\u043d",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-ATTRIBUTE"
+              },
+              {
+                "id":48,
+                "orth":"\u0432\u0441\u0442\u0430\u0432\u043b\u0435\u043d\u044b",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":49,
+                "orth":"\u043a\u043b\u0430\u043f\u0430\u043d\u044b",
+                "space":" ",
+                "tag":"-",
+                "ner":"U-COMPONENT"
+              },
+              {
+                "id":50,
+                "orth":",",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":51,
+                "orth":"\u043f\u0440\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":52,
+                "orth":"\u044d\u0442\u043e\u043c",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":53,
+                "orth":"\u0432",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":54,
+                "orth":"\u0442\u0435\u043b\u0435",
+                "space":" ",
+                "tag":"-",
+                "ner":"U-COMPONENT"
+              },
+              {
+                "id":55,
+                "orth":"\u0441\u0435\u0434\u043b\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"U-COMPONENT"
+              },
+              {
+                "id":56,
+                "orth":"\u0432\u044b\u043f\u043e\u043b\u043d\u0435\u043d\u044b",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":57,
+                "orth":"\u0441\u043a\u0432\u043e\u0437\u043d\u044b\u0435",
+                "space":" ",
+                "tag":"-",
+                "ner":"U-ATTRIBUTE"
+              },
+              {
+                "id":58,
+                "orth":"\u043a\u0430\u043d\u0430\u043b\u044b",
+                "space":" ",
+                "tag":"-",
+                "ner":"U-COMPONENT"
+              },
+              {
+                "id":59,
+                "orth":",",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":60,
+                "orth":"\u043f\u0440\u0435\u0434\u043d\u0430\u0437\u043d\u0430\u0447\u0435\u043d\u043d\u044b\u0435",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":61,
+                "orth":"\u0434\u043b\u044f",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":62,
+                "orth":"\u043f\u0440\u043e\u0445\u043e\u0434\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-ATTRIBUTE"
+              },
+              {
+                "id":63,
+                "orth":"\u0436\u0438\u0434\u043a\u043e\u0441\u0442\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-ATTRIBUTE"
+              },
+              {
+                "id":64,
+                "orth":"\u043f\u0440\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":65,
+                "orth":"\u043f\u0435\u0440\u0435\u0432\u043e\u0434\u0435",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":66,
+                "orth":"\u043a\u043b\u0430\u043f\u0430\u043d\u043e\u0432",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":67,
+                "orth":"\u0438\u0437",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":68,
+                "orth":"\u0437\u0430\u043a\u0440\u044b\u0442\u043e\u0433\u043e",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":69,
+                "orth":"\u0432",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":70,
+                "orth":"\u043e\u0442\u043a\u0440\u044b\u0442\u043e\u0435",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":71,
+                "orth":"\u043f\u043e\u043b\u043e\u0436\u0435\u043d\u0438\u0435",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":72,
+                "orth":".",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":73,
+                "orth":"\u0412",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":74,
+                "orth":"\u043e\u0442\u043b\u0438\u0447\u0438\u0438",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":75,
+                "orth":"\u043e\u0442",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":76,
+                "orth":"\u043f\u0440\u043e\u0442\u043e\u0442\u0438\u043f\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":77,
+                "orth":",",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":78,
+                "orth":"\u043a\u0430\u0436\u0434\u044b\u0439",
+                "space":" ",
+                "tag":"-",
+                "ner":"U-ATTRIBUTE"
+              },
+              {
+                "id":79,
+                "orth":"\u043a\u043b\u0430\u043f\u0430\u043d",
+                "space":" ",
+                "tag":"-",
+                "ner":"U-COMPONENT"
+              },
+              {
+                "id":80,
+                "orth":"\u0441\u043d\u0430\u0431\u0436\u0435\u043d",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":81,
+                "orth":"\u043a\u0440\u0435\u0441\u0442\u043e\u043e\u0431\u0440\u0430\u0437\u043d\u044b\u043c",
+                "space":" ",
+                "tag":"-",
+                "ner":"U-ATTRIBUTE"
+              },
+              {
+                "id":82,
+                "orth":"\u0434\u0435\u043b\u0438\u0442\u0435\u043b\u0435\u043c",
+                "space":" ",
+                "tag":"-",
+                "ner":"B-COMPONENT"
+              },
+              {
+                "id":83,
+                "orth":"\u043f\u043e\u0442\u043e\u043a\u0430",
+                "space":" ",
+                "tag":"-",
+                "ner":"L-COMPONENT"
+              },
+              {
+                "id":84,
+                "orth":".",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":85,
+                "orth":"4",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":86,
+                "orth":"\u0437.\u043f",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":87,
+                "orth":".",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":88,
+                "orth":"\u0444",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":89,
+                "orth":"-",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":90,
+                "orth":"\u043b\u044b",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":91,
+                "orth":",",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":92,
+                "orth":"3",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":93,
+                "orth":"\u0444\u0438\u0433",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              },
+              {
+                "id":94,
+                "orth":".",
+                "space":" ",
+                "tag":"-",
+                "ner":"O"
+              }
+            ],
+            "brackets":[
+
+            ]
+          }
+        ],
+        "cats":[
+
+        ],
+        "entities":[
+          [
+            251,
+            274,
+            "SYSTEM"
+          ],
+          [
+            290,
+            295,
+            "COMPONENT"
+          ],
+          [
+            298,
+            324,
+            "COMPONENT"
+          ],
+          [
+            339,
+            361,
+            "ATTRIBUTE"
+          ],
+          [
+            372,
+            379,
+            "COMPONENT"
+          ],
+          [
+            393,
+            397,
+            "COMPONENT"
+          ],
+          [
+            398,
+            403,
+            "COMPONENT"
+          ],
+          [
+            414,
+            422,
+            "ATTRIBUTE"
+          ],
+          [
+            423,
+            429,
+            "COMPONENT"
+          ],
+          [
+            452,
+            468,
+            "ATTRIBUTE"
+          ],
+          [
+            552,
+            558,
+            "ATTRIBUTE"
+          ],
+          [
+            559,
+            565,
+            "COMPONENT"
+          ],
+          [
+            574,
+            588,
+            "ATTRIBUTE"
+          ],
+          [
+            589,
+            605,
+            "COMPONENT"
+          ]
+        ],
+        "links":[
+
+        ]
+      }
+    ]
+  }
+]

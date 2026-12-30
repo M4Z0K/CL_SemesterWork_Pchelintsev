@@ -1,0 +1,1484 @@
+[
+  {
+    "documentName": "task-26",
+    "document": "Насос предназначен для транспортирования материалов и их смесей с консистенцией от жидкой суспензии до вязкой массы, которая содержит твердые частицы. Двухцилиндровый насос для суспензий содержит загрузочный бункер для приема суспензии, мешалку с валом и трубчатым золотником, который расположен в загрузочном бункере и предназначен для управления чередующимися циклами всасывающего и нагнетательного хода цилиндров подачи. Трубчатый золотник содержит впускное колено, совершающее поворотное качание перед входными отверстиями цилиндров подачи, и выпускное колено, соединенное поворотным устройством с нагнетательным трубопроводом. Входные отверстия цилиндров подачи расположены позади задней стенки загрузочного бункера, а выпускное колено расположено между задней стенкой и валом мешалки. Впускное и выпускное колена трубчатого золотника имеют L-образную форму с перегибом примерно под прямым углом. Осевой центр выпускного колена наклонен в вертикальной плоскости в сторону задней стенки загрузочного бункера. Впускное колено L-образного угла ориентировано вниз. Создается удобная работа устройства, в бункере не остается никаких остатков бетона. 6 з.п. ф-лы, 3 ил.",
+    "tokens": [
+      {
+        "text": "Двухцилиндровый насос для суспензий",
+        "start": 151,
+        "end": 186,
+        "token_start": 22,
+        "token_end": 25,
+        "entityLabel": "SYSTEM",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "загрузочный бункер",
+        "start": 196,
+        "end": 214,
+        "token_start": 27,
+        "token_end": 28,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "мешалку",
+        "start": 237,
+        "end": 244,
+        "token_start": 33,
+        "token_end": 33,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "валом",
+        "start": 247,
+        "end": 252,
+        "token_start": 35,
+        "token_end": 35,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "трубчатым золотником",
+        "start": 255,
+        "end": 275,
+        "token_start": 37,
+        "token_end": 38,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "загрузочном бункере",
+        "start": 298,
+        "end": 317,
+        "token_start": 43,
+        "token_end": 44,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "Трубчатый золотник",
+        "start": 424,
+        "end": 442,
+        "token_start": 58,
+        "token_end": 59,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "впускное колено",
+        "start": 452,
+        "end": 467,
+        "token_start": 61,
+        "token_end": 62,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "входными отверстиями",
+        "start": 506,
+        "end": 526,
+        "token_start": 68,
+        "token_end": 69,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "цилиндров подачи",
+        "start": 527,
+        "end": 543,
+        "token_start": 70,
+        "token_end": 71,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "выпускное колено",
+        "start": 547,
+        "end": 563,
+        "token_start": 74,
+        "token_end": 75,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "поворотным устройством",
+        "start": 577,
+        "end": 599,
+        "token_start": 78,
+        "token_end": 79,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "нагнетательным трубопроводом",
+        "start": 602,
+        "end": 630,
+        "token_start": 81,
+        "token_end": 82,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "Входные отверстия",
+        "start": 632,
+        "end": 649,
+        "token_start": 84,
+        "token_end": 85,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "цилиндров подачи",
+        "start": 650,
+        "end": 666,
+        "token_start": 86,
+        "token_end": 87,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "задней стенки",
+        "start": 686,
+        "end": 699,
+        "token_start": 90,
+        "token_end": 91,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "загрузочного бункера",
+        "start": 700,
+        "end": 720,
+        "token_start": 92,
+        "token_end": 93,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "выпускное колено",
+        "start": 724,
+        "end": 740,
+        "token_start": 96,
+        "token_end": 97,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "задней стенкой",
+        "start": 759,
+        "end": 773,
+        "token_start": 100,
+        "token_end": 101,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "валом",
+        "start": 776,
+        "end": 781,
+        "token_start": 103,
+        "token_end": 103,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "мешалки",
+        "start": 782,
+        "end": 789,
+        "token_start": 104,
+        "token_end": 104,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "Впускное",
+        "start": 791,
+        "end": 799,
+        "token_start": 106,
+        "token_end": 106,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "выпускное колена",
+        "start": 802,
+        "end": 818,
+        "token_start": 108,
+        "token_end": 109,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "трубчатого золотника",
+        "start": 819,
+        "end": 839,
+        "token_start": 110,
+        "token_end": 111,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "выпускного колена",
+        "start": 915,
+        "end": 932,
+        "token_start": 126,
+        "token_end": 127,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "задней стенки",
+        "start": 977,
+        "end": 990,
+        "token_start": 134,
+        "token_end": 135,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "загрузочного бункера",
+        "start": 991,
+        "end": 1011,
+        "token_start": 136,
+        "token_end": 137,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "Впускное колено",
+        "start": 1013,
+        "end": 1028,
+        "token_start": 139,
+        "token_end": 140,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "приема суспензии",
+        "start": 219,
+        "end": 235,
+        "token_start": 30,
+        "token_end": 31,
+        "entityLabel": "ATTRIBUTE",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "L-образную форму",
+        "start": 846,
+        "end": 862,
+        "token_start": 113,
+        "token_end": 116,
+        "entityLabel": "ATTRIBUTE",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "перегибом примерно под прямым углом",
+        "start": 865,
+        "end": 900,
+        "token_start": 118,
+        "token_end": 122,
+        "entityLabel": "ATTRIBUTE",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "Осевой центр",
+        "start": 902,
+        "end": 914,
+        "token_start": 124,
+        "token_end": 125,
+        "entityLabel": "ATTRIBUTE",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "вертикальной плоскости",
+        "start": 944,
+        "end": 966,
+        "token_start": 130,
+        "token_end": 131,
+        "entityLabel": "ATTRIBUTE",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "L-образного угла",
+        "start": 1029,
+        "end": 1045,
+        "token_start": 141,
+        "token_end": 144,
+        "entityLabel": "ATTRIBUTE",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "совершающее поворотное качание перед",
+        "start": 469,
+        "end": 505,
+        "token_start": 64,
+        "token_end": 67,
+        "entityLabel": "ATTRIBUTE",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "управления чередующимися циклами всасывающего и нагнетательного хода цилиндров подачи",
+        "start": 337,
+        "end": 422,
+        "token_start": 48,
+        "token_end": 56,
+        "entityLabel": "ATTRIBUTE",
+        "propertiesList": [],
+        "commentsList": []
+      }
+    ],
+    "relations": [
+      {
+        "child": 22,
+        "head": 33,
+        "relationLabel": "PART-OF",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 22,
+        "head": 27,
+        "relationLabel": "PART-OF",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 33,
+        "head": 35,
+        "relationLabel": "PART-OF",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 43,
+        "head": 37,
+        "relationLabel": "LOCATED-AT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 27,
+        "head": 30,
+        "relationLabel": "ATTRIBUTE-FOR",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 58,
+        "head": 61,
+        "relationLabel": "PART-OF",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 70,
+        "head": 68,
+        "relationLabel": "PART-OF",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 68,
+        "head": 61,
+        "relationLabel": "LOCATED-AT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 58,
+        "head": 74,
+        "relationLabel": "PART-OF",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 78,
+        "head": 74,
+        "relationLabel": "CONNECTED-WITH",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 78,
+        "head": 81,
+        "relationLabel": "CONNECTED-WITH",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 86,
+        "head": 84,
+        "relationLabel": "PART-OF",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 92,
+        "head": 90,
+        "relationLabel": "PART-OF",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 100,
+        "head": 84,
+        "relationLabel": "LOCATED-AT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 100,
+        "head": 96,
+        "relationLabel": "LOCATED-AT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 103,
+        "head": 96,
+        "relationLabel": "LOCATED-AT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 104,
+        "head": 103,
+        "relationLabel": "PART-OF",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 110,
+        "head": 106,
+        "relationLabel": "PART-OF",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 110,
+        "head": 108,
+        "relationLabel": "PART-OF",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 106,
+        "head": 113,
+        "relationLabel": "ATTRIBUTE-FOR",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 108,
+        "head": 113,
+        "relationLabel": "ATTRIBUTE-FOR",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 106,
+        "head": 118,
+        "relationLabel": "ATTRIBUTE-FOR",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 126,
+        "head": 124,
+        "relationLabel": "ATTRIBUTE-FOR",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 126,
+        "head": 130,
+        "relationLabel": "ATTRIBUTE-FOR",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 139,
+        "head": 141,
+        "relationLabel": "ATTRIBUTE-FOR",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 33,
+        "head": 37,
+        "relationLabel": "PART-OF",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 37,
+        "head": 48,
+        "relationLabel": "ATTRIBUTE-FOR",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 108,
+        "head": 118,
+        "relationLabel": "ATTRIBUTE-FOR",
+        "propertiesList": [],
+        "commentsList": []
+      }
+    ]
+  },
+  {
+    "documentName": "task-29",
+    "document": "Изобретение относится к устройствам для подъема жидкости из скважин для использования в нефтедобывающей промышленности для добычи нефти. Привод содержит двигатель, редуктор, механизм, преобразующий вращательное движение в возвратно-поступательное. Оси преобразующего механизма, противовеса и гибкого звена находятся вблизи одной вертикальной плоскости. Верхний ведомый шкив установлен в корпусе с возможностью вращения и ограниченного перемещения вдоль оси преобразующего механизма для регулирования натяжения непрерывного гибкого звена при помощи натяжного механизма. Механизм состоит из подвижного корпуса с осью шкива, установленного на продольных салазках корпуса привода и соединенного с толкателем. Толкатель выполнен в виде винтового домкрата, состоящего из оснований домкрата, соединенных шарнирами в виде ромба. Противоположные углы ромба выполнены с возможностью сближения или расхождения под действием винтовой пары. Одно основание домкрата зафиксировано относительно корпуса, а другое основание - относительно подвижного корпуса. Винт винтовой пары соединен с электрическим приводом для перемещения основания домкрата с подвижной частью натяжного механизма при ослаблении натяжения гибкого звена ниже выбранной величины усилия натяжения гибкого звена. Содержит датчик нагрузки, функционально связанный с блоком управления. Автоматически поддерживается постоянное натяжение гибкого звена преобразующего механизма с дистанционным диагностированием его работы, а также исключается влияние момента страгивания на работоспособность натяжного механизма. 4 ил.",
+    "tokens": [
+      {
+        "text": "Привод",
+        "start": 137,
+        "end": 143,
+        "token_start": 18,
+        "token_end": 18,
+        "entityLabel": "SYSTEM",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "двигатель",
+        "start": 153,
+        "end": 162,
+        "token_start": 20,
+        "token_end": 20,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "редуктор",
+        "start": 164,
+        "end": 172,
+        "token_start": 22,
+        "token_end": 22,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "механизм",
+        "start": 174,
+        "end": 182,
+        "token_start": 24,
+        "token_end": 24,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "преобразующий вращательное движение в возвратно-поступательное",
+        "start": 184,
+        "end": 246,
+        "token_start": 26,
+        "token_end": 32,
+        "entityLabel": "ATTRIBUTE",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "Оси",
+        "start": 248,
+        "end": 251,
+        "token_start": 34,
+        "token_end": 34,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "преобразующего механизма",
+        "start": 252,
+        "end": 276,
+        "token_start": 35,
+        "token_end": 36,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "противовеса",
+        "start": 278,
+        "end": 289,
+        "token_start": 38,
+        "token_end": 38,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "гибкого звена",
+        "start": 292,
+        "end": 305,
+        "token_start": 40,
+        "token_end": 41,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "вертикальной плоскости",
+        "start": 329,
+        "end": 351,
+        "token_start": 45,
+        "token_end": 46,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "ведомый шкив",
+        "start": 361,
+        "end": 373,
+        "token_start": 49,
+        "token_end": 50,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "Верхний",
+        "start": 353,
+        "end": 360,
+        "token_start": 48,
+        "token_end": 48,
+        "entityLabel": "ATTRIBUTE",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "корпусе",
+        "start": 387,
+        "end": 394,
+        "token_start": 53,
+        "token_end": 53,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "Механизм",
+        "start": 569,
+        "end": 577,
+        "token_start": 75,
+        "token_end": 75,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "подвижного корпуса",
+        "start": 589,
+        "end": 607,
+        "token_start": 78,
+        "token_end": 79,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "осью шкива",
+        "start": 610,
+        "end": 620,
+        "token_start": 81,
+        "token_end": 82,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "привода",
+        "start": 668,
+        "end": 675,
+        "token_start": 89,
+        "token_end": 89,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "корпуса",
+        "start": 660,
+        "end": 667,
+        "token_start": 88,
+        "token_end": 88,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "продольных салазках",
+        "start": 640,
+        "end": 659,
+        "token_start": 86,
+        "token_end": 87,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "толкателем",
+        "start": 693,
+        "end": 703,
+        "token_start": 93,
+        "token_end": 93,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "Толкатель",
+        "start": 705,
+        "end": 714,
+        "token_start": 95,
+        "token_end": 95,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "винтового домкрата",
+        "start": 731,
+        "end": 749,
+        "token_start": 99,
+        "token_end": 100,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "домкрата",
+        "start": 775,
+        "end": 783,
+        "token_start": 105,
+        "token_end": 105,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "оснований",
+        "start": 765,
+        "end": 774,
+        "token_start": 104,
+        "token_end": 104,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "шарнирами",
+        "start": 797,
+        "end": 806,
+        "token_start": 108,
+        "token_end": 108,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "ромба",
+        "start": 814,
+        "end": 819,
+        "token_start": 111,
+        "token_end": 111,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "ромба",
+        "start": 842,
+        "end": 847,
+        "token_start": 115,
+        "token_end": 115,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "Противоположные углы",
+        "start": 821,
+        "end": 841,
+        "token_start": 113,
+        "token_end": 114,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "сближения или расхождения",
+        "start": 873,
+        "end": 898,
+        "token_start": 119,
+        "token_end": 121,
+        "entityLabel": "ATTRIBUTE",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "винтовой пары",
+        "start": 913,
+        "end": 926,
+        "token_start": 124,
+        "token_end": 125,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "основание",
+        "start": 933,
+        "end": 942,
+        "token_start": 128,
+        "token_end": 128,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "домкрата",
+        "start": 943,
+        "end": 951,
+        "token_start": 129,
+        "token_end": 129,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "корпуса",
+        "start": 979,
+        "end": 986,
+        "token_start": 132,
+        "token_end": 132,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "Одно",
+        "start": 928,
+        "end": 932,
+        "token_start": 127,
+        "token_end": 127,
+        "entityLabel": "ATTRIBUTE",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "другое",
+        "start": 990,
+        "end": 996,
+        "token_start": 135,
+        "token_end": 135,
+        "entityLabel": "ATTRIBUTE",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "основание",
+        "start": 997,
+        "end": 1006,
+        "token_start": 136,
+        "token_end": 136,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "подвижного корпуса",
+        "start": 1022,
+        "end": 1040,
+        "token_start": 139,
+        "token_end": 140,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "винтовой пары",
+        "start": 1047,
+        "end": 1060,
+        "token_start": 143,
+        "token_end": 144,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "Винт",
+        "start": 1042,
+        "end": 1046,
+        "token_start": 142,
+        "token_end": 142,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "электрическим приводом",
+        "start": 1072,
+        "end": 1094,
+        "token_start": 147,
+        "token_end": 148,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "перемещения основания домкрата с подвижной частью натяжного механизма при ослаблении натяжения гибкого звена ниже выбранной величины усилия натяжения гибкого звена",
+        "start": 1099,
+        "end": 1262,
+        "token_start": 150,
+        "token_end": 169,
+        "entityLabel": "ATTRIBUTE",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "датчик нагрузки",
+        "start": 1273,
+        "end": 1288,
+        "token_start": 172,
+        "token_end": 173,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "блоком управления",
+        "start": 1316,
+        "end": 1333,
+        "token_start": 178,
+        "token_end": 179,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "вращения и ограниченного перемещения вдоль оси преобразующего механизма для регулирования натяжения непрерывного гибкого звена при помощи натяжного механизма",
+        "start": 410,
+        "end": 567,
+        "token_start": 56,
+        "token_end": 73,
+        "entityLabel": "ATTRIBUTE",
+        "propertiesList": [],
+        "commentsList": []
+      }
+    ],
+    "relations": [
+      {
+        "child": 18,
+        "head": 20,
+        "relationLabel": "PART-OF",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 18,
+        "head": 22,
+        "relationLabel": "PART-OF",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 18,
+        "head": 24,
+        "relationLabel": "PART-OF",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 24,
+        "head": 26,
+        "relationLabel": "ATTRIBUTE-FOR",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 35,
+        "head": 34,
+        "relationLabel": "PART-OF",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 38,
+        "head": 34,
+        "relationLabel": "PART-OF",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 40,
+        "head": 34,
+        "relationLabel": "PART-OF",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 45,
+        "head": 34,
+        "relationLabel": "LOCATED-AT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 49,
+        "head": 48,
+        "relationLabel": "ATTRIBUTE-FOR",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 53,
+        "head": 49,
+        "relationLabel": "LOCATED-AT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 75,
+        "head": 78,
+        "relationLabel": "PART-OF",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 78,
+        "head": 81,
+        "relationLabel": "PART-OF",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 89,
+        "head": 88,
+        "relationLabel": "PART-OF",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 88,
+        "head": 86,
+        "relationLabel": "PART-OF",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 86,
+        "head": 78,
+        "relationLabel": "LOCATED-AT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 93,
+        "head": 78,
+        "relationLabel": "CONNECTED-WITH",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 99,
+        "head": 95,
+        "relationLabel": "IN-MANNER-OF",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 105,
+        "head": 104,
+        "relationLabel": "PART-OF",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 99,
+        "head": 104,
+        "relationLabel": "PART-OF",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 111,
+        "head": 108,
+        "relationLabel": "IN-MANNER-OF",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 108,
+        "head": 104,
+        "relationLabel": "CONNECTED-WITH",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 115,
+        "head": 113,
+        "relationLabel": "PART-OF",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 113,
+        "head": 119,
+        "relationLabel": "ATTRIBUTE-FOR",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 113,
+        "head": 124,
+        "relationLabel": "CONNECTED-WITH",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 129,
+        "head": 128,
+        "relationLabel": "PART-OF",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 128,
+        "head": 127,
+        "relationLabel": "ATTRIBUTE-FOR",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 132,
+        "head": 128,
+        "relationLabel": "CONNECTED-WITH",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 136,
+        "head": 135,
+        "relationLabel": "ATTRIBUTE-FOR",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 139,
+        "head": 136,
+        "relationLabel": "CONNECTED-WITH",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 143,
+        "head": 142,
+        "relationLabel": "PART-OF",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 147,
+        "head": 142,
+        "relationLabel": "CONNECTED-WITH",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 142,
+        "head": 150,
+        "relationLabel": "ATTRIBUTE-FOR",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 178,
+        "head": 172,
+        "relationLabel": "CONNECTED-WITH",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 147,
+        "head": 172,
+        "relationLabel": "PART-OF",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 49,
+        "head": 56,
+        "relationLabel": "ATTRIBUTE-FOR",
+        "propertiesList": [],
+        "commentsList": []
+      }
+    ]
+  },
+  {
+    "documentName": "task-46",
+    "document": "Полезная модель относится к области гидромашиностроения и предназначена для использования в насосах высокого и сверхвысокого давления. Технический результат - снижение интенсивности износа деталей клапанной группы насоса.Полезная модель раскрывает клапанную группу насоса, состоящую из седла с центральным осевым каналом, в который с противоположных сторон вставлены клапаны, при этом в теле седла выполнены сквозные каналы, предназначенные для прохода жидкости при переводе клапанов из закрытого в открытое положение. В отличии от прототипа, каждый клапан снабжен крестообразным делителем потока. 4 з.п. ф-лы, 3 фиг.",
+    "tokens": [
+      {
+        "text": "клапанную группу насоса",
+        "start": 248,
+        "end": 271,
+        "token_start": 31,
+        "token_end": 33,
+        "entityLabel": "SYSTEM",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "седла",
+        "start": 286,
+        "end": 291,
+        "token_start": 37,
+        "token_end": 37,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "центральным осевым каналом",
+        "start": 294,
+        "end": 320,
+        "token_start": 39,
+        "token_end": 41,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "противоположных сторон",
+        "start": 334,
+        "end": 356,
+        "token_start": 46,
+        "token_end": 47,
+        "entityLabel": "ATTRIBUTE",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "клапаны",
+        "start": 367,
+        "end": 374,
+        "token_start": 49,
+        "token_end": 49,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "теле",
+        "start": 387,
+        "end": 391,
+        "token_start": 54,
+        "token_end": 54,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "седла",
+        "start": 392,
+        "end": 397,
+        "token_start": 55,
+        "token_end": 55,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "сквозные",
+        "start": 408,
+        "end": 416,
+        "token_start": 57,
+        "token_end": 57,
+        "entityLabel": "ATTRIBUTE",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "каналы",
+        "start": 417,
+        "end": 423,
+        "token_start": 58,
+        "token_end": 58,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "прохода жидкости",
+        "start": 445,
+        "end": 461,
+        "token_start": 62,
+        "token_end": 63,
+        "entityLabel": "ATTRIBUTE",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "каждый",
+        "start": 543,
+        "end": 549,
+        "token_start": 78,
+        "token_end": 78,
+        "entityLabel": "ATTRIBUTE",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "клапан",
+        "start": 550,
+        "end": 556,
+        "token_start": 79,
+        "token_end": 79,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "крестообразным",
+        "start": 565,
+        "end": 579,
+        "token_start": 81,
+        "token_end": 81,
+        "entityLabel": "ATTRIBUTE",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "text": "делителем потока",
+        "start": 580,
+        "end": 596,
+        "token_start": 82,
+        "token_end": 83,
+        "entityLabel": "COMPONENT",
+        "propertiesList": [],
+        "commentsList": []
+      }
+    ],
+    "relations": [
+      {
+        "child": 31,
+        "head": 37,
+        "relationLabel": "PART-OF",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 37,
+        "head": 39,
+        "relationLabel": "PART-OF",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 49,
+        "head": 46,
+        "relationLabel": "ATTRIBUTE-FOR",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 39,
+        "head": 49,
+        "relationLabel": "LOCATED-AT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 55,
+        "head": 54,
+        "relationLabel": "PART-OF",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 58,
+        "head": 57,
+        "relationLabel": "ATTRIBUTE-FOR",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 54,
+        "head": 58,
+        "relationLabel": "LOCATED-AT",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 58,
+        "head": 62,
+        "relationLabel": "ATTRIBUTE-FOR",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 79,
+        "head": 78,
+        "relationLabel": "ATTRIBUTE-FOR",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 79,
+        "head": 82,
+        "relationLabel": "PART-OF",
+        "propertiesList": [],
+        "commentsList": []
+      },
+      {
+        "child": 82,
+        "head": 81,
+        "relationLabel": "ATTRIBUTE-FOR",
+        "propertiesList": [],
+        "commentsList": []
+      }
+    ]
+  }
+]
